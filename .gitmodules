@@ -1,0 +1,9 @@
+[submodule "Numerical-Methods-for-Nonlinear-Systems-and-Optimization"]
+	path = Numerical-Methods-for-Nonlinear-Systems-and-Optimization
+	url = https://github.com/calcuttarain/Numerical-Methods-for-Nonlinear-Systems-and-Optimization.git
+[submodule "optimization-techniques"]
+	path = optimization-techniques
+	url = https://github.com/calcuttarain/optimization-techniques.git
+[submodule "Signal-Processing"]
+	path = Signal-Processing
+	url = https://github.com/calcuttarain/Signal-Processing.git
